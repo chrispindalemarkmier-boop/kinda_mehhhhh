@@ -1,0 +1,49 @@
+name: prototype
+description: "A new Flutter project."
+
+publish_to: 'none' 
+version: 1.0.0+1
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database & Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.2
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  
+  # File/Image handling
+  image_picker: ^1.0.4
+  file_picker: ^6.1.1
+  
+  # Utilities
+  intl: ^0.18.1
+  flutter_secure_storage: ^9.0.2
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^1.1.3
+  build_runner: ^2.4.4
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Assets configuration
+  assets:
+    - assets/campus_bg.jpg
+  
+  # Fonts configuration (optional - add if you have font files)
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
